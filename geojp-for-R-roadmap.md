@@ -21,4 +21,5 @@
   * 都市交通調査
   * 都市計画調査都市交通調査
   * 都市計画調査
+* 介護サービス情報 https://www.mhlw.go.jp/stf/kaigo-kouhyou_opendata.html
 * 地理院タイル
